@@ -53,8 +53,10 @@ test("planTargets keeps a minimum-gross ranked book in chop", () => {
 
 test("planTargets grossScale halves the book across the split boundary", () => {
   const scored = [
-    { symbol: "BTC-PERP.HYPERLIQUID", score: 2 },
-    { symbol: "ETH-PERP.HYPERLIQUID", score: 2 },
+    { symbol: "BTC-PERP.HYPERLIQUID", score: 1 },
+    { symbol: "ETH-PERP.HYPERLIQUID", score: 1 },
+    { symbol: "SOL-PERP.HYPERLIQUID", score: 1 },
+    { symbol: "ZEC-PERP.HYPERLIQUID", score: 1 },
   ];
   const full = planTargets(scored, 1).gross;
   const half = planTargets(scored, 0.5).gross;
