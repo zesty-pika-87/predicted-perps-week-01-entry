@@ -4,6 +4,9 @@
 // the output folder, so the house can verify which fresh predicted.gg agent
 // this entry is bound to. The live perps bot lives in node/bot.mjs and runs
 // on the entrant's own machine during the race window; nothing here trades.
+// Strategy summary: multi-horizon momentum basket, 120-240% gross, -1%
+// persisted day-stop lockout, +1.5% profit bank, funding guard, flat
+// before the deadline — see README.md and node/bot.mjs for the full rules.
 import { copyFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
